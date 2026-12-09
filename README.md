@@ -43,13 +43,15 @@ Announcement bar · Header + cart · Hero · Benefits · Products (filterable) �
 
 ## Videos
 
-Three vertical reels (15 s, 480x848, with voice) are rendered from the `VIDEOS` array in `assets/js/main.js`. Clicking a card opens a pop-up with just the video.
+Five vertical reels (with voice) are rendered from the `VIDEOS` array in `assets/js/main.js`. Clicking a card opens a pop-up with just the video.
 
 | Slug | Story |
 |------|-------|
 | `01-lista-para-despegar` | Flight attendant gets ready in five minutes |
 | `03-mama-en-modo-turbo` | Mom does Lift, Define and Kiss in the car |
 | `04-mirada-en-60-segundos` | Eye-look tutorial: Lift + Define |
+| `05-tu-rutina-esencial` | Full routine at the vanity, from bare face to ready (30 s) |
+| `06-me-quede-dormida` | Overslept: quick makeup and out the door (20 s) |
 
 The untouched originals are in `videos/source/`. The site copies are re-encoded for a fast start on the web, and each poster in `assets/img/posters/` is a frame from its video. To replace a video, keep the same file name:
 
@@ -68,10 +70,11 @@ Requires Google Chrome (renders the cards with the brand web fonts), Pillow, and
 
 ## TODO before launch
 
-- Final prices in RD$ (current ones in `PRODUCTS` / `KIT` and the kit block in `index.html` are placeholders)
-- Checkout / e-commerce backend (cart is client-side only)
-- Newsletter provider (form currently only validates)
-- Confirm the social handles (links assume `lamcedbeauty` on Instagram, TikTok and Facebook)
+- Final prices in RD$ (current ones in `PRODUCTS` / `KIT` and the kit block in `index.html` are placeholders, including Rubor's RD$1,250)
+- Rubor product photo (`assets/img/p-rubor.jpg`, prompt in `prompts/images.md`); until it exists the card shows a branded placeholder. Then set its `img` in `PRODUCTS`
+- Decide whether the Kit Esenciales should include Rubor (it currently lists the original five)
+- Checkout / e-commerce backend: checkout is **simulated** (collects delivery data and a payment method, shows a fake order number, empties the cart; nothing is sent or charged)
+- Newsletter provider: subscription is **simulated** (shows a success message, nothing is sent)
 - Confirm FAQ policies (shipping times, RD$3,000 free-shipping threshold, 15-day returns, payment methods)
-- Contact form backend (form currently only validates)
+- Contact form backend: sending is **simulated** (shows a success message, nothing is sent)
 - Videos 01, 03, 04 carry the generator's "creatify" watermark: re-export them without it and replace the files in `videos/source/` + `videos/` (same names)

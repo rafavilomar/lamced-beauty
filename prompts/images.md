@@ -41,6 +41,8 @@ Use a diverse cast of Latina / Caribbean women (the brand is from the Dominican 
 
 **Ratio:** 4:5 (≈1000×1250) · **Where:** product cards. Same setup for all five so the grid feels like one shoot.
 
+**Tip:** attach one of the existing product photos (for example `assets/img/p-kiss.jpg`) and say *"same setup, lighting and marble pedestal as the attached photo"* so a new product matches the others.
+
 Shared setup to include in each: *"Single product hero shot, centered, on a nude champagne (#E8D1BF) seamless background with a soft blush gradient, a small round marble pedestal, a soft reflection, a few scattered pink rose petals, gentle shadow to the right."*
 
 | File | Prompt (add the shared setup) |
@@ -50,6 +52,7 @@ Shared setup to include in each: *"Single product hero shot, centered, on a nude
 | `p-sculpt.jpg` | An open round rose-gold compact with a mirror lid, containing a two-tone contour powder (cool taupe and warm bronze), a fluffy rose-gold contour brush resting beside it with a little powder dust. |
 | `p-kiss.jpg` | A rose-gold bullet lipstick, uncapped and twisted up, mauve-pink shade, its dusty-rose case standing next to it; two more lipsticks in nude and berry lying in the background, slightly out of focus. |
 | `p-lift.jpg` | A polished rose-gold eyelash curler with blush-pink silicone handles, standing next to its dusty-rose box (box with a small line-art logo, no readable text). |
+| `p-rubor.jpg` | A round compact blush with a polished rose-gold case and mirror lid, open, showing a pressed warm rose-pink powder with the line-art woman logo embossed in the powder; a fluffy rose-gold blush brush resting beside it with a little pink powder dust on the marble. Its small dusty-rose box stands behind it, slightly out of focus (line-art logo only, no readable text). |
 
 ## 3. Kit Esenciales (gift box)
 
@@ -68,11 +71,17 @@ Shared setup to include in each: *"Single product hero shot, centered, on a nude
 | `tip-lift.jpg` | Macro beauty close-up, landscape 4:3. One eye of the attached model, warm brown iris, a polished rose-gold eyelash curler with blush-pink silicone handles (the attached Lift curler) gently clamping her lashes at the base; her fingertips with nude manicure hold the handles at the bottom of the frame. Lashes long and lifted, a fine black winged eyeliner, soft brushed brows, glowing skin. Focus on the lashes and the curler pad, the rest softly out of focus. Warm diffused light, blush pink tones. The curler has no logo and no text. |
 | `tip-kiss.jpg` | Beauty close-up, landscape 4:3. The lower half of the attached model's face: she applies a mauve-pink bullet lipstick in a polished rose-gold tube (the attached Kiss lipstick) to her full lips, mouth slightly open, lips half painted. In the lower left, her other hand rests near her chin showing three lipstick swatches on the back of her hand: nude, mauve and berry. Soft warm light, blush pink background, shallow depth of field, realistic lip texture. No text or lettering on the lipstick or anywhere. |
 
-## 5. About us — "Six Women. One Beauty."
+## 5. About us — "Six Women. One Beauty." (silhouettes)
 
-**File:** `about-six-women.jpg` · **Ratio:** 4:5
+**File:** `about-siluetas.jpg` (done) · **Ratio:** 4:5 portrait (≈1600×2000) · **Where:** "Nosotras" section. Faces should not be recognizable: the six founders are represented, not portrayed.
 
-> Editorial group portrait of six Latina and Caribbean women of different ages (21 to 60), skin tones, body types and hairstyles (curly, straight, braids, short silver hair), standing close together and laughing, dressed in coordinated ivory, nude, blush and dusty-rose outfits. Dusty-rose studio backdrop with a softly glowing arch behind them. Warm, joyful, empowering, natural makeup on everyone.
+**Option A: backlit photo (recommended)**
+
+> Editorial fashion photograph, portrait 4:5. Six women stand side by side in a loose, natural group, shown as dark silhouettes against a large softly glowing arch of warm light in a dusty-rose studio (#975854 walls, the arch glowing blush pink #D9AAA5 to ivory #FAF5F0 at its center). Strong backlight from inside the arch: their bodies and faces are in deep shadow with no visible facial features, only a thin warm rose-gold (#B98972) rim light tracing their outlines. Each woman has a clearly different silhouette: one with big voluminous curly hair, one with long straight hair past her shoulders, one with long box braids, one with a short pixie cut, one with a chin-length bob, one with a high bun. Different heights and body types, relaxed confident poses (one with a hand on her hip, two with arms linked, one turned slightly sideways), elegant flowing dresses and tailored blazers whose shapes read clearly in silhouette. Floor reflects the glow softly. Minimal, luxurious, empowering, cinematic. No text, no logos, no watermarks.
+
+**Option B: illustration**
+
+> Elegant minimalist editorial illustration, portrait 4:5. Six women shown as flat silhouettes standing close together, filled with solid tones from a dusty-rose palette (#975854, #B98972, #D9AAA5, #7e4642), each slightly different so they read as individuals, with a thin ivory gap between overlapping figures. No facial features. Each has a distinct hairstyle (voluminous curls, long straight hair, long braids, short pixie, chin-length bob, high bun) and a distinct pose and body type. Behind them, a fine-line rose-gold arch on a soft nude champagne (#E8D1BF) to ivory (#FAF5F0) background. Refined, fashion-magazine style, smooth vector look, generous empty space at the top. No text, no logos, no watermarks.
 
 ## 6. Instagram grid (4 posts)
 
