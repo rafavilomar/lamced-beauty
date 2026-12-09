@@ -71,7 +71,6 @@ Requires Google Chrome (renders the cards with the brand web fonts), Pillow, and
 ## TODO before launch
 
 - Final prices in RD$ (current ones in `PRODUCTS` / `KIT` and the kit block in `index.html` are placeholders, including Rubor's RD$1,250)
-- Rubor product photo (`assets/img/p-rubor.jpg`, prompt in `prompts/images.md`); until it exists the card shows a branded placeholder. Then set its `img` in `PRODUCTS`
 - Decide whether the Kit Esenciales should include Rubor (it currently lists the original five)
 - Checkout / e-commerce backend: checkout is **simulated** (collects delivery data and a payment method, shows a fake order number, empties the cart; nothing is sent or charged)
 - Newsletter provider: subscription is **simulated** (shows a success message, nothing is sent)

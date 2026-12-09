@@ -403,6 +403,7 @@ p { margin: 0 0 1em; }
 .done__icon svg, .success svg { width: 30px; height: 30px; fill: none; stroke: var(--ivory); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 @keyframes pop { 0% { transform: scale(.4); opacity: 0; } 100% { transform: none; opacity: 1; } }
 .contact__form.is-sent > :not(.sent) { display: none; }
+.newsletter__ok { margin: 1rem auto 0; }
 .success { display: inline-flex; align-items: center; gap: .8rem; text-align: left; background: var(--ivory); color: var(--ink); padding: .9rem 1.2rem; border-radius: 16px; max-width: 520px; }
 .success svg { flex: none; width: 34px; height: 34px; padding: 6px; border-radius: 50%; background: var(--dusty-rose); }
 

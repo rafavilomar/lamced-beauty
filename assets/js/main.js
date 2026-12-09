@@ -15,7 +15,7 @@
       desc: "Color intenso e hidratante. 4 g.", badge: "Nuevos tonos" },
     { id: "lift", name: "Lift", type: "Rizador de pestañas", cat: "ojos", price: 1650, img: "assets/img/p-lift.jpg",
       desc: "Curvatura perfecta, acabado natural." },
-    { id: "rubor", name: "Rubor", type: "Rubor compacto", cat: "rostro", price: 1250, img: null,   // photo pending: prompts/images.md → p-rubor.jpg
+    { id: "rubor", name: "Rubor", type: "Rubor compacto", cat: "rostro", price: 1250, img: "assets/img/p-rubor.jpg",
       desc: "Color natural, efecto saludable. 8 g.", badge: "Nuevo" },
   ];
   const KIT = { id: "kit", name: "Kit Esenciales", type: "Colección completa", price: 5500, img: "assets/img/box.jpg" };
@@ -328,12 +328,14 @@
   $$("a", nav).forEach(a => a.addEventListener("click", () => { nav.classList.remove("is-open"); toggle.setAttribute("aria-expanded", false); }));
 
   // ---------- Newsletter (simulated) ----------
-  const form = $(".newsletter__form"), msg = $(".newsletter .form-msg");
-  $("#email").errorEl = msg;                 // the line under the form doubles as the field's error message
+  const form = $(".newsletter__form"), msg = $(".newsletter .form-msg"), ok = $(".newsletter__ok");
+  $("#email").errorEl = msg;                 // the line under the form shows the field's error
+  form.addEventListener("input", () => { ok.hidden = true; });
   validate(form, null, async d => {
     await fakeSend($("[type=submit]", form));
-    form.hidden = true;
-    msg.innerHTML = `<span class="success">${CHECK}<span>¡Bienvenida a la comunidad LAMCED! Enviamos tu código de 10% de descuento a <strong>${d.email}</strong>.</span></span>`;
+    form.reset(); resetValidation(form);
+    ok.innerHTML = `${CHECK}<span>¡Bienvenida a la comunidad LAMCED! Enviamos tu código de 10% de descuento a <strong>${d.email}</strong>.</span>`;
+    ok.hidden = false;
   });
 
   // ---------- Contact form (simulated) ----------
